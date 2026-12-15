@@ -1,7 +1,8 @@
 fn main() {
+    // Enter the nth Fibonacci number position
     let position = 23;
-    let num = get_fibonacci_number(position);
 
+    let num = get_fibonacci_number(position);
     println!("The {position}th Fibonacci number is: {num}");
 }
 
